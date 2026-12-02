@@ -3,7 +3,7 @@ FitnessHub Subscription Analytics
 
 An interactive Tableau report analyzing customer subscription behavior at FitnessHub, built from Fitness_Subscriptions_Dataset.xlsx (customers and transactions, ~65K transactions joined on Customer_ID).
 
-Workbook: Subscription_Analytics_.twbx
+Workbook: Subscription Analytics.twbx
 
 Report Pages
 Page	Question answered

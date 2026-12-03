@@ -75,7 +75,7 @@ Cohort	Break-even
 2024	After 3 months
 2025	After 6 months
 
-# Tools & Method
+## Tools & Method
 Tableau, with a relationship between customers and transactions on Customer_ID
 Forecast: Start Of Month calculated field used as the time axis
 Cohort matrix: customers grouped by signup month, with active customers counted by months since first subscription and a diverging color scale
@@ -84,15 +84,3 @@ Data model
 
 Data model: customers and transactions relationship
 
-Repository Structure
-text
-.
-├── README.md
-├── Subscription Analytics.twbx
-└── data/
-    ├── Fitness_Subscriptions_Dataset.xlsx
-    └── Screenshots/
-        ├── cac-vs-ltv.png
-        ├── cohort-analysis.png
-        ├── data_model.png
-        └── revenue-forecast.png

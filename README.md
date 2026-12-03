@@ -72,7 +72,9 @@ Cumulative LTV vs. total CAC by cohort
 Cumulative LTV is compared against Total CAC for the 2024 and 2025 cohorts.
 
 Cohort	Break-even
+
 2024	After 3 months
+
 2025	After 6 months
 
 ## Tools & Method

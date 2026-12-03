@@ -43,20 +43,25 @@ Forecast values
 
 Values are taken from the Tableau tooltips. Lower and Upper are the bounds of the 95% prediction interval.
 
-Month	Forecast	Lower	Upper
-Feb 2026	~$235K	~$195K	~$276K
-Mar 2026	TODO	TODO	TODO
-Apr 2026	TODO	TODO	TODO
-May 2026	TODO	TODO	TODO
-Jun 2026	TODO	TODO	TODO
-Jul 2026	TODO	TODO	TODO
-Aug 2026	TODO	TODO	TODO
-Sep 2026	TODO	TODO	TODO
-Oct 2026	TODO	TODO	TODO
-Nov 2026	TODO	TODO	TODO
-Dec 2026	TODO	TODO	TODO
-Jan 2027	~$321K	~$243K	~$399K
-12-month total	~$3.33M	TODO	TODO
+### Forecast values
+
+Values are taken from the Tableau tooltips. Lower and Upper are the bounds of the 95% prediction interval.
+
+| Month | Forecast | Lower | Upper |
+|---|---|---|---|
+| Feb 2026 | ~$235K | ~$195K | ~$276K |
+| Mar 2026 | TODO | TODO | TODO |
+| Apr 2026 | TODO | TODO | TODO |
+| May 2026 | TODO | TODO | TODO |
+| Jun 2026 | TODO | TODO | TODO |
+| Jul 2026 | TODO | TODO | TODO |
+| Aug 2026 | TODO | TODO | TODO |
+| Sep 2026 | TODO | TODO | TODO |
+| Oct 2026 | TODO | TODO | TODO |
+| Nov 2026 | TODO | TODO | TODO |
+| Dec 2026 | TODO | TODO | TODO |
+| Jan 2027 | ~$321K | ~$243K | ~$399K |
+| **12-month total** | **~$3.33M** | TODO | TODO |
 
 ## Takeaways
 

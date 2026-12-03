@@ -10,9 +10,9 @@ Customer Cohort	When do customers cancel?
 Revenue Forecast	What revenue should we expect over the next 12 months?
 CAC vs. LTV	How long until each cohort pays back its acquisition cost?
 Executive Summary	What are the key findings and recommendations?
-1. Customer Cohort Analysis: when do customers cancel?
+# 1. Customer Cohort Analysis: when do customers cancel?
 
-# Customer cohort retention matrix
+Customer cohort retention matrix
 
 Customers typically cancel at month 3. The pattern is nearly identical across every monthly cohort from January 2024 to December 2025.
 

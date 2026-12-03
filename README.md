@@ -84,5 +84,3 @@ Cohort matrix: customers grouped by signup month, with active customers counted 
 CAC vs. LTV: running sum of revenue vs. Total CAC, filterable by cohort year
 Data model
 
-Data model: customers and transactions relationship
-

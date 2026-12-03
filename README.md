@@ -43,8 +43,8 @@ Note: The most recent month (Jan 2026, $194K) may be a partial month, which woul
 
 Cumulative LTV is compared against Total CAC for the 2024 and 2025 cohorts.
 
-2024 cohort: breaks even after 7 months
-2025 cohort: breaks even after 7 months
+2024 cohort: breaks even after 3 months
+2025 cohort: breaks even after 6 months
 
 
 Tools & Method

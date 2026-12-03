@@ -39,7 +39,6 @@ Customers typically cancel at month 3. The pattern is nearly identical across ev
 
 ## 2. Revenue Forecast: next 12 months
 
-![12-month revenue forecast](screenshots/revenue_forecast.png)
 
 ### Forecast settings
 
@@ -85,7 +84,7 @@ The total's Lower and Upper are the sums of the monthly bounds, so they give a w
 
 ## 3. CAC vs. LTV: break-even
 
-![Cumulative LTV vs. total CAC by cohort](screenshots/cac_vs_ltv.png)
+
 
 Cumulative LTV is compared against Total CAC for the 2024 and 2025 cohorts.
 
@@ -103,9 +102,7 @@ Cumulative LTV is compared against Total CAC for the 2024 and 2025 cohorts.
 - **Cohort matrix:** customers grouped by signup month, with active customers counted by months since first subscription and a diverging color scale
 - **CAC vs. LTV:** running sum of revenue vs. Total CAC, filterable by cohort year
 
-### Data model
 
-![Data model: customers and transactions relationship](screenshots/data_model.png)
 
 ## Repository Structure
 

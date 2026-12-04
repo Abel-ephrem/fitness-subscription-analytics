@@ -11,7 +11,7 @@ An interactive Tableau report analyzing customer subscription behavior at Fitnes
 | Customer Cohort | When do customers cancel? |
 | Revenue Forecast | What revenue should we expect over the next 12 months? |
 | CAC vs. LTV | How long until each cohort pays back its acquisition cost? |
-| Executive Summary | What are the key findings and recommendations? |
+
 
 ---
 

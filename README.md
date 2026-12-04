@@ -118,7 +118,7 @@ Total CAC is read from the position of the gray line on each chart, so it is app
 
 ### Data model
 
-![Data model: customers and transactions relationship](screenshots/data_model.png)
+![Data model: customers and transactions relationship](Screenshots/data_model.png)
 
 ## Repository Structure
 

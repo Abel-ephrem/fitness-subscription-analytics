@@ -17,7 +17,7 @@ An interactive Tableau report analyzing customer subscription behavior at Fitnes
 
 ## 1. Customer Cohort Analysis: when do customers cancel?
 
-![Customer cohort retention matrix](screenshots/cohort_analysis.png)
+![Customer cohort retention matrix](Screenshots/cohort_analysis.png)
 
 Customers typically cancel at month 3. The pattern is nearly identical across every monthly cohort from January 2024 to December 2025.
 

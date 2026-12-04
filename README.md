@@ -17,7 +17,7 @@ An interactive Tableau report analyzing customer subscription behavior at Fitnes
 
 ## 1. Customer Cohort Analysis: when do customers cancel?
 
-![Customer cohort retention matrix](screenshots/cohort_analysis.png)
+![Customer cohort retention matrix](Screenshots/cohort_analysis.png)
 
 Customers typically cancel at month 3. The pattern is nearly identical across every monthly cohort from January 2024 to December 2025.
 
@@ -39,7 +39,7 @@ Customers typically cancel at month 3. The pattern is nearly identical across ev
 
 ## 2. Revenue Forecast: next 12 months
 
-![12-month revenue forecast](screenshots/revenue_forecast.png)
+![12-month revenue forecast](Screenshots/revenue_forecast.png)
 
 ### Forecast settings
 
@@ -89,15 +89,15 @@ The dashboard compares the running sum of revenue (cumulative LTV) against Total
 
 ### All cohorts
 
-![Cumulative LTV vs. Total CAC, all cohorts](screenshots/cac_vs_ltv.png)
+![Cumulative LTV vs. Total CAC, all cohorts](Screenshots/cac_vs_ltv.png)
 
 ### 2024 cohort
 
-![Cumulative LTV vs. Total CAC, 2024 cohort](screenshots/2024_cac_vs_ltv.png)
+![Cumulative LTV vs. Total CAC, 2024 cohort](Screenshots/2024_cac_vs_ltv.png)
 
 ### 2025 cohort
 
-![Cumulative LTV vs. Total CAC, 2025 cohort](screenshots/2025_cac_vs_ltv.png)
+![Cumulative LTV vs. Total CAC, 2025 cohort](Screenshots/2025_cac_vs_ltv.png)
 
 ### Break-even summary
 

@@ -93,11 +93,11 @@ The dashboard compares the running sum of revenue (cumulative LTV) against Total
 
 ### 2024 cohort
 
-![Cumulative LTV vs. Total CAC, 2024 cohort](Screenshots/2024_cac_vs_ltv.png)
+![Cumulative LTV vs. Total CAC, 2024 cohort](Screenshots/2024%20cac_vs_ltv.png)
 
 ### 2025 cohort
 
-![Cumulative LTV vs. Total CAC, 2025 cohort](Screenshots/2025_cac_vs_ltv.png)
+![Cumulative LTV vs. Total CAC, 2025 cohort](Screenshots/2025%20cac_vs_ltv.png)
 
 ### Break-even summary
 

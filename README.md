@@ -85,7 +85,6 @@ The total's Lower and Upper are the sums of the monthly bounds, so they give a w
 ## 3. CAC vs. LTV: break-even
 
 ![Cumulative LTV vs. total CAC by cohort](Screenshots/2024cac_vs_ltv.png)
-![Cumulative LTV vs. total CAC by cohort](Screenshots/2025cac_vs_ltv.png)
 
 Cumulative LTV is compared against Total CAC for the 2024 and 2025 cohorts.
 
